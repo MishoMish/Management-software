@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Data files — contain sensitive client and billing information
+# The folders are kept (via .gitkeep) but the actual data is never committed
+data/clients.json
+data/settings.json
+data/months/*.json
